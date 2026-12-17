@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test · Secure Test</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/exam.js"></script>
+</head>
+<body class="exam">
+
+<!-- Step 1: checks and consent -->
+<main class="wrap narrow" id="pre" style="padding-top:2rem">
+  <p class="muted">Loading…</p>
+</main>
+
+<!-- Step 2: the test (hidden until full screen + camera are on) -->
+<div id="test" hidden>
+  <div class="exam-bar">
+    <div><strong id="bar-event"></strong> <span class="small" id="bar-who"></span></div>
+    <span class="save-state" id="save-state"></span>
+    <span class="timer" id="timer">--:--</span>
+    <button id="submit-btn" class="secondary" type="button">Submit</button>
+  </div>
+  <main class="wrap exam-content" id="questions"></main>
+  <div class="watermark" id="watermark" aria-hidden="true"></div>
+  <video class="cam" id="cam" autoplay muted playsinline></video>
+</div>
+
+<!-- Covers the test whenever the rules are not met -->
+<div class="shield" id="shield" role="alertdialog" aria-live="assertive">
+  <div class="box">
+    <h2 id="shield-title"></h2>
+    <p id="shield-text"></p>
+    <button id="shield-btn" type="button"></button>
+  </div>
+</div>
+
+<!-- In-page confirm (a browser confirm() would take focus away and count as leaving) -->
+<div class="shield" id="confirm" role="dialog">
+  <div class="box">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div class="row" style="justify-content:center">
+      <button id="confirm-no" type="button" class="secondary">Cancel</button>
+      <button id="confirm-yes" type="button">Submit</button>
+    </div>
+  </div>
+</div>
+
+<!-- Step 3: finished -->
+<main class="wrap narrow" id="done" hidden style="padding-top:3rem"></main>
+</body>
+</html>

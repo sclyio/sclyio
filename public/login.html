@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · Secure Test</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/login.js"></script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Secure Test</a><nav></nav></div></header>
+<main class="wrap narrow">
+  <h1>Staff sign in</h1>
+  <p class="muted">For tournament directors, coaches, captains and event supervisors. Competitors: <a href="/take">take a test here</a>.</p>
+  <form class="card" id="form">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p class="error"></p>
+    <button type="submit">Sign in</button>
+  </form>
+  <p>No account? <a href="/signup">Create one</a>.</p>
+</main>
+</body>
+</html>

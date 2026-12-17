@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Secure Test</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/index.js"></script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Secure Test</a><nav></nav></div></header>
+<main class="wrap">
+  <h1>Secure online tests for Science Olympiad</h1>
+  <p class="muted">Run invitationals, team tryouts and mock competitions online, with a proctored test page.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h2 style="margin-top:0">Taking a test?</h2>
+      <p>Enter the code your coach or tournament director gave your team.</p>
+      <a class="button" href="/take">Take a test</a>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Running a competition?</h2>
+      <p>Tournament directors, coaches, captains and event supervisors sign in here.</p>
+      <div class="row"><a class="button" href="/login">Sign in</a><a class="button secondary" href="/signup">Create account</a></div>
+    </div>
+  </div>
+
+  <h2>Who it's for</h2>
+  <table>
+    <tr><th>Account</th><th>What it can do</th></tr>
+    <tr><td>Tournament director</td><td>Creates invitationals, adds events and teams, assigns event supervisors, sees overall standings.</td></tr>
+    <tr><td>Coach / captain</td><td>Creates team tryouts and mock competitions, with the same admin tools.</td></tr>
+    <tr><td>Event supervisor</td><td>Writes the tests and grades the events they are assigned to, and reviews each team's proctoring record.</td></tr>
+    <tr><td>Competitors</td><td>No account needed: they join with a team code and their name.</td></tr>
+  </table>
+
+  <h2>How tests are secured</h2>
+  <ul>
+    <li><strong>Full screen required.</strong> The test is hidden whenever the browser leaves full screen. Every exit is logged.</li>
+    <li><strong>Time away is tracked.</strong> Switching tabs, switching apps or losing connection is logged with how long it lasted.</li>
+    <li><strong>Copy and paste are blocked</strong>, along with right-click, drag and drop, printing and common shortcuts.</li>
+    <li><strong>Screenshots are deterred.</strong> Screenshot keys are logged and the test is hidden when the window loses focus. Every page carries a watermark with the competitor's name and team, so leaked images can be traced.</li>
+    <li><strong>Webcam recording.</strong> Each competitor's camera and microphone are recorded for the whole test and uploaded as they go. Supervisors can watch them next to the event log.</li>
+    <li><strong>Automatic AI review.</strong> After each test, the server scans every recording for times when no face is visible, more than one face is in view, the head is turned away, or someone is talking. Each finding links to that moment in the video for a supervisor to judge.</li>
+    <li><strong>Server-side timer.</strong> The deadline is enforced by the server, not the browser.</li>
+  </ul>
+  <p class="muted small">A web page cannot fully stop screenshots or a second device. These controls make cheating hard and visible. Supervisors make the final call from the logs and recordings.</p>
+  <p class="muted small">Not affiliated with or endorsed by Science Olympiad, Inc.</p>
+</main>
+</body>
+</html>

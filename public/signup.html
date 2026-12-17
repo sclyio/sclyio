@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account · Secure Test</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/signup.js"></script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">Secure Test</a><nav></nav></div></header>
+<main class="wrap narrow">
+  <h1>Create a staff account</h1>
+  <form class="card" id="form">
+    <label for="role">I am a…</label>
+    <select id="role" name="role" required>
+      <option value="director">Tournament director (runs invitationals)</option>
+      <option value="coach">Coach or captain (runs tryouts and mock competitions)</option>
+      <option value="supervisor">Event supervisor (writes and grades tests)</option>
+    </select>
+    <p class="muted small" id="role-help"></p>
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="password">Password (8 characters or more)</label>
+    <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+    <p class="error"></p>
+    <button type="submit">Create account</button>
+  </form>
+  <p>Already have an account? <a href="/login">Sign in</a>.</p>
+</main>
+</body>
+</html>
